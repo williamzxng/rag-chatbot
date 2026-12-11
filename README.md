@@ -10,11 +10,32 @@ Ask questions about your TXT files and PDFs. Each answer links to the file and p
 2. **Ask a question.** The app embeds your question too. Supabase uses pgvector to find passages with a similar meaning.
 3. **Check the answer.** The model answers from those passages and their neighbours. Click a citation to read the original words. If the files don’t contain the answer, the chatbot says so.
 
-## What you can do
+## What you can do in the full app
 
-- Chat across saved files, filter by type or upload date, and delete documents.
-- Change the chunk size, overlap and number of search results. Inspect which passages matched and their similarity scores.
-- See response time, token use and estimated cost per question. [View the evaluation results](evals/search-efficiency.md)
+### Phase 1 · Ask a document a question
+
+- Upload a TXT file and preview the extracted text, the chunks it was split into, and the embedding for each chunk.
+- Ask “What colour is the lantern in shot 12?” The app uses cosine similarity to find relevant chunks and passes them to the model. With the sample notes, the answer is **blue**. [Studio notes.txt](<Studio notes.txt>)
+
+### Phase 2 · Search saved documents
+
+- Save a file once. Supabase stores the document and links it to its chunks and embeddings. After a refresh, ask the same question and pgvector searches the saved passages.
+
+### Phase 3 · Manage a library
+
+- Add several TXT files and PDFs with selectable text. Follow each file as it processes, see when it’s ready to chat with, and retry a failed upload.
+- Ask across files in one chat, or filter by file type or upload date. For example, select **PDF** to search only the camera handoff notes. Deleting a file also removes its saved chunks.
+
+### Phase 4 · See why a passage matched
+
+- Click a citation to see the filename, chunk number and quoted words. Open **Retrieved chunks** to compare similarity scores and see which neighbouring passages supplied context.
+- Change the chunk size and overlap, preview the split, then regenerate embeddings. Ask the same question with **top-K** set to 1 and then 4 to compare the matches.
+- Try “Who bought the lantern?” The notes describe its colour but leave out the buyer, so chat reports the missing detail.
+
+### Phase 5 · Measure quality, speed and cost
+
+- Run the 12 sample questions to check whether search found the expected facts and whether the cited passages support the answers. The recorded run retrieved all 14 expected facts. [Evaluation results](evals/search-efficiency.md)
+- Open **Request details** under a reply to see time spent embedding, searching and generating, plus token usage and estimated OpenAI cost.
 
 ## Run it locally
 
