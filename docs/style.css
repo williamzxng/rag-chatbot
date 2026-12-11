@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light;
+  --ink: #272d28;
+  --green: #345140;
+  --muted: #566458;
+  --rule: #cdd6c9;
+  color: var(--ink);
+  background: #f8f7f2;
+  font: 16px/1.55 "DM Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { max-width: 52rem; padding: 0 clamp(1rem, 4vw, 2.5rem); margin: auto; }
+a { color: var(--green); text-underline-offset: .2em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #48714f; outline-offset: 4px; }
+header, footer { display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
+header { padding: 1.4rem 0; border-bottom: 1px solid var(--rule); font-weight: 650; }
+header a, footer a { font-size: .87rem; }
+.book { display: inline-grid; place-items: center; background: var(--green); color: #fff; border-radius: .55rem; width: 2.2rem; height: 2.2rem; margin-right: .35rem; }
+h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 500; }
+h1 { font-size: clamp(2.7rem, 8vw, 4.55rem); line-height: 1.04; letter-spacing: -.055em; margin: 2.5rem 0 .6rem; }
+h2 { font-size: 1.7rem; line-height: 1.15; margin: 0 0 .85rem; }
+.intro { max-width: 38rem; color: var(--muted); }
+section { margin: 2.1rem 0; }
+.files { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 17rem),1fr)); gap: .65rem; }
+.file { display: flex; align-items: center; gap: .7rem; font-size: .91rem; color: var(--ink); padding: .9rem; text-decoration: none; border: 1px solid var(--rule); background: #f3f5ef; border-radius: .7rem; }
+.file:hover { background: #e7eee4; }
+.paper { border: 1px solid #adbbab; border-radius: .17rem; padding: .3rem .2rem; color: var(--green); font: 700 .65rem/1.25 system-ui,sans-serif; }
+.arrow { margin-left: auto; color: var(--muted); }
+summary { cursor: pointer; }
+.question { margin: .5rem 0; border: 1px solid var(--rule); background: #fffefb; border-radius: .7rem; }
+.question > summary { padding: .95rem 1.1rem; font-weight: 600; }
+.question[open] { border-color: #879985; }
+.question[open] > summary { color: var(--green); border-bottom: 1px solid var(--rule); }
+.answer { padding: 1rem 1.1rem; }
+.answer h3 { color: var(--muted); font-size: .85rem; margin: 0; }
+.claim { margin-bottom: .8rem; }
+.claim p { margin: .35rem 0; }
+.citation { margin: .2rem 0; }
+.citation summary { width: fit-content; padding: .22rem .5rem; background: #e8eee3; border-radius: .35rem; color: #294332; font-size: .83rem; }
+blockquote { border-left: 2px solid #97aa8b; margin: .5rem .4rem; padding-left: .85rem; }
+mark { background: #f2e7a8; color: inherit; }
+.matches { border-top: 1px solid var(--rule); padding-top: .7rem; font-size: .85rem; }
+.matches p { color: var(--muted); }
+.matches ol { padding-left: 1.6rem; }
+.matches li { padding: .25rem 0; }
+.matches li span:last-child { margin-left: .65rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+footer { flex-wrap: wrap; border-top: 1px solid var(--rule); padding: 1.2rem 0 2.5rem; }

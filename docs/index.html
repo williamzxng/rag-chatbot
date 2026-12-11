@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Explore answers, citations and retrieval scores from a document chatbot using two sample production notes.">
+<title>RAG Chatbot · Sample library</title>
+<link rel="stylesheet" href="./style.css">
+</head><body>
+<header><span><b class="book" aria-hidden="true">▤</b> RAG Chatbot</span><a href="https://github.com/williamzxng/rag-chatbot">GitHub repository ↗</a></header>
+<main>
+<h1>Ask the sample library.</h1>
+<p class="intro">Explore twelve questions from a recorded chatbot run. Open a citation to see the words behind each answer.</p>
+<section aria-labelledby="library"><h2 id="library">Sample documents</h2><div class="files"><a class="file" href="https://github.com/williamzxng/rag-chatbot/blob/main/Studio%20notes.txt"><span class="paper" aria-hidden="true">TXT</span><span>Studio notes.txt</span><span class="arrow" aria-hidden="true">↗</span></a><a class="file" href="https://github.com/williamzxng/rag-chatbot/blob/main/orbit-house-handoff.pdf"><span class="paper" aria-hidden="true">PDF</span><span>orbit-house-handoff.pdf</span><span class="arrow" aria-hidden="true">↗</span></a></div></section>
+<section aria-labelledby="chat"><h2 id="chat">Questions and answers</h2>
+<details name="sample" class="question" id="review-and-meetup" open>
+  <summary>What time is the lighting review, and which room is booked for the camera handoff?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>The next lighting review is at 3:30.</p><details class="citation"><summary>Studio notes.txt · Chunk 4</summary><blockquote><mark>lighting review is at 3:30</mark></blockquote></details></div><div class="claim"><p>The Orbit House camera handoff takes place in Screening Room Cedar.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 8</summary><blockquote><mark>The Orbit House camera handoff takes place in</mark></blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 9</summary><blockquote><mark>takes place in Screening Room Cedar.</mark> Bring the</blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>Studio notes.txt · Chunk 4</span><span>0.653</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.506</span></li><li><span>orbit-house-handoff.pdf · Chunk 7</span><span>0.503</span></li><li><span>orbit-house-handoff.pdf · Chunk 8</span><span>0.502</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="lantern-colour">
+  <summary>What colour is the lantern in shot 12?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>Shot 12 uses a blue lantern.</p><details class="citation"><summary>Studio notes.txt · Chunk 2</summary><blockquote>notes — Thursday <mark>Shot 12 uses a blue lantern.</mark></blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>Studio notes.txt · Chunk 2</span><span>0.666</span></li><li><span>Studio notes.txt · Chunk 3</span><span>0.564</span></li><li><span>Studio notes.txt · Chunk 4</span><span>0.346</span></li><li><span>orbit-house-handoff.pdf · Chunk 10</span><span>0.304</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="lighting-review">
+  <summary>When is the next lighting review?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>The next lighting review is at 3:30.</p><details class="citation"><summary>Studio notes.txt · Chunk 3</summary><blockquote>uses a blue lantern. <mark>The next lighting review is</mark></blockquote></details><details class="citation"><summary>Studio notes.txt · Chunk 4</summary><blockquote><mark>lighting review is at 3:30</mark></blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>Studio notes.txt · Chunk 4</span><span>0.723</span></li><li><span>Studio notes.txt · Chunk 3</span><span>0.648</span></li><li><span>Studio notes.txt · Chunk 2</span><span>0.354</span></li><li><span>orbit-house-handoff.pdf · Chunk 10</span><span>0.303</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="notes-day">
+  <summary>Which weekday appears in the heading of the studio notes?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>The heading of the studio notes shows Thursday.</p><details class="citation"><summary>Studio notes.txt · Chunk 1</summary><blockquote><mark>Studio notes — Thursday</mark></blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>Studio notes.txt · Chunk 1</span><span>0.641</span></li><li><span>Studio notes.txt · Chunk 2</span><span>0.361</span></li><li><span>Studio notes.txt · Chunk 4</span><span>0.309</span></li><li><span>orbit-house-handoff.pdf · Chunk 2</span><span>0.300 · below cutoff</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="lens-choice">
+  <summary>Which focal length should we fit for the opening dolly shot?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>Fit a 35 mm lens for the opening dolly shot.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 3</summary><blockquote><mark>the opening dolly shot uses a 35 mm lens.</mark> Keep the</blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 4</summary><blockquote><mark>35 mm lens.</mark> Keep the lens at eye level as the</blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>orbit-house-handoff.pdf · Chunk 3</span><span>0.706</span></li><li><span>orbit-house-handoff.pdf · Chunk 2</span><span>0.627</span></li><li><span>orbit-house-handoff.pdf · Chunk 4</span><span>0.466</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.437</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="camera-height">
+  <summary>How high should the camera be as it moves into the courtyard?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>The camera should be kept at eye level as it enters the courtyard.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 4</summary><blockquote>35 mm lens. <mark>Keep the lens at eye level as the</mark></blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 5</summary><blockquote><mark>at eye level as the camera enters the courtyard.</mark></blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>orbit-house-handoff.pdf · Chunk 5</span><span>0.758</span></li><li><span>orbit-house-handoff.pdf · Chunk 6</span><span>0.563</span></li><li><span>orbit-house-handoff.pdf · Chunk 4</span><span>0.471</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.468</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="handoff-room">
+  <summary>Where should I go for the Orbit House camera handoff?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>The Orbit House camera handoff takes place in Screening Room Cedar.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 8</summary><blockquote><mark>The Orbit House camera handoff takes place in</mark></blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 9</summary><blockquote><mark>takes place in Screening Room Cedar.</mark> Bring the</blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>orbit-house-handoff.pdf · Chunk 8</span><span>0.854</span></li><li><span>orbit-house-handoff.pdf · Chunk 7</span><span>0.810</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.773</span></li><li><span>orbit-house-handoff.pdf · Chunk 6</span><span>0.741</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="handoff-materials">
+  <summary>What paperwork and images do I need to bring to the handoff?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>Bring the camera report to the handoff.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 10</summary><blockquote>Cedar. <mark>Bring the camera report</mark> and the reference</blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 11</summary><blockquote>and the reference stills <mark>to the handoff.</mark></blockquote></details></div><div class="claim"><p>Bring the reference stills to the handoff.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 10</summary><blockquote>Cedar. Bring the camera report <mark>and the reference</mark></blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 11</summary><blockquote>and the reference <mark>stills to the handoff.</mark></blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>orbit-house-handoff.pdf · Chunk 11</span><span>0.449</span></li><li><span>orbit-house-handoff.pdf · Chunk 7</span><span>0.407</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.377</span></li><li><span>orbit-house-handoff.pdf · Chunk 8</span><span>0.372</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="prop-and-camera">
+  <summary>What colour lantern is in shot 12, and how high should the camera be when entering the courtyard?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>Shot 12 uses a blue lantern.</p><details class="citation"><summary>Studio notes.txt · Chunk 2</summary><blockquote>notes — Thursday <mark>Shot 12 uses a blue lantern.</mark></blockquote></details></div><div class="claim"><p>The camera should be at eye level when entering the courtyard.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 5</summary><blockquote><mark>at eye level as the camera enters the courtyard.</mark></blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 4</summary><blockquote>35 mm lens. <mark>Keep the lens at eye level as the</mark></blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>orbit-house-handoff.pdf · Chunk 5</span><span>0.613</span></li><li><span>Studio notes.txt · Chunk 2</span><span>0.553</span></li><li><span>orbit-house-handoff.pdf · Chunk 6</span><span>0.507</span></li><li><span>Studio notes.txt · Chunk 3</span><span>0.472</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="lens-and-room">
+  <summary>For Orbit House, which lens opens the film and where does the camera handoff happen?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>The opening dolly shot uses a 35 mm lens.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 3</summary><blockquote><mark>the opening dolly shot uses a 35 mm lens.</mark> Keep the</blockquote></details></div><div class="claim"><p>The Orbit House camera handoff takes place in Screening Room Cedar.</p><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 8</summary><blockquote><mark>The Orbit House camera handoff takes place in</mark></blockquote></details><details class="citation"><summary>orbit-house-handoff.pdf · Chunk 9</summary><blockquote><mark>takes place in Screening Room Cedar.</mark> Bring the</blockquote></details></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>orbit-house-handoff.pdf · Chunk 8</span><span>0.805</span></li><li><span>orbit-house-handoff.pdf · Chunk 7</span><span>0.780</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.772</span></li><li><span>orbit-house-handoff.pdf · Chunk 2</span><span>0.750</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="missing-buyer">
+  <summary>Who bought the lantern used in shot 12?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>The passages don’t answer that question.</p></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>Studio notes.txt · Chunk 2</span><span>0.626</span></li><li><span>Studio notes.txt · Chunk 3</span><span>0.496</span></li><li><span>orbit-house-handoff.pdf · Chunk 2</span><span>0.378</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.360</span></li></ol></details>
+  </div>
+</details>
+<details name="sample" class="question" id="unrelated-cooking">
+  <summary>How long should I boil pasta?</summary>
+  <div class="answer"><h3>Recorded answer</h3><div class="claim"><p>I couldn’t find a close enough match in these files to answer. Try a more specific question or choose another file.</p></div>
+  <details class="matches"><summary>View the four closest chunks</summary><p>Cosine similarity · cutoff 0.30</p><ol><li><span>orbit-house-handoff.pdf · Chunk 4</span><span>0.109 · below cutoff</span></li><li><span>orbit-house-handoff.pdf · Chunk 1</span><span>0.073 · below cutoff</span></li><li><span>Studio notes.txt · Chunk 4</span><span>0.073 · below cutoff</span></li><li><span>orbit-house-handoff.pdf · Chunk 3</span><span>0.069 · below cutoff</span></li></ol></details>
+  </div>
+</details>
+</section>
+</main>
+<footer><a href="https://github.com/williamzxng/rag-chatbot#run-it-locally">Run the full chatbot with your own files ↗</a><a href="https://github.com/williamzxng/rag-chatbot/blob/main/evals/neighbour-search.md">View the recorded evaluation ↗</a></footer>
+</body></html>

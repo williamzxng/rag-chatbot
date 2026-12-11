@@ -1,0 +1,114 @@
+{
+  "documents": [
+    {"key": "studio", "file": "Studio notes.txt", "id": "7420857add28dca717f3d447baede24f"},
+    {"key": "orbit", "file": "orbit-house-handoff.pdf", "id": "5c9273a0644aa6255c2ab5e33eb5b6a4"}
+  ],
+  "evidence": [
+    {"key": "lantern", "document": "studio", "quote": "blue lantern"},
+    {"key": "review-time", "document": "studio", "quote": "3:30"},
+    {"key": "notes-day", "document": "studio", "quote": "Thursday"},
+    {"key": "lens", "document": "orbit", "quote": "35 mm lens"},
+    {"key": "height", "document": "orbit", "quote": "eye level"},
+    {"key": "room", "document": "orbit", "quote": "Screening Room Cedar"},
+    {"key": "report", "document": "orbit", "quote": "camera report"},
+    {"key": "stills", "document": "orbit", "quote": "reference stills"}
+  ],
+  "cases": [
+    {
+      "id": "lantern-colour",
+      "question": "What colour is the lantern in shot 12?",
+      "answer": "Blue.",
+      "evidence": [
+        "lantern"
+      ]
+    },
+    {
+      "id": "lighting-review",
+      "question": "When is the next lighting review?",
+      "answer": "3:30.",
+      "evidence": [
+        "review-time"
+      ]
+    },
+    {
+      "id": "notes-day",
+      "question": "Which weekday appears in the heading of the studio notes?",
+      "answer": "Thursday.",
+      "evidence": [
+        "notes-day"
+      ]
+    },
+    {
+      "id": "lens-choice",
+      "question": "Which focal length should we fit for the opening dolly shot?",
+      "answer": "35 mm.",
+      "evidence": [
+        "lens"
+      ]
+    },
+    {
+      "id": "camera-height",
+      "question": "How high should the camera be as it moves into the courtyard?",
+      "answer": "At eye level.",
+      "evidence": [
+        "height"
+      ]
+    },
+    {
+      "id": "handoff-room",
+      "question": "Where should I go for the Orbit House camera handoff?",
+      "answer": "Screening Room Cedar.",
+      "evidence": [
+        "room"
+      ]
+    },
+    {
+      "id": "handoff-materials",
+      "question": "What paperwork and images do I need to bring to the handoff?",
+      "answer": "The camera report and the reference stills.",
+      "evidence": [
+        "report",
+        "stills"
+      ]
+    },
+    {
+      "id": "prop-and-camera",
+      "question": "What colour lantern is in shot 12, and how high should the camera be when entering the courtyard?",
+      "answer": "A blue lantern. Keep the camera at eye level.",
+      "evidence": [
+        "lantern",
+        "height"
+      ]
+    },
+    {
+      "id": "lens-and-room",
+      "question": "For Orbit House, which lens opens the film and where does the camera handoff happen?",
+      "answer": "A 35 mm lens. The handoff is in Screening Room Cedar.",
+      "evidence": [
+        "lens",
+        "room"
+      ]
+    },
+    {
+      "id": "review-and-meetup",
+      "question": "What time is the lighting review, and which room is booked for the camera handoff?",
+      "answer": "The review is at 3:30. The handoff is in Screening Room Cedar.",
+      "evidence": [
+        "review-time",
+        "room"
+      ]
+    },
+    {
+      "id": "missing-buyer",
+      "question": "Who bought the lantern used in shot 12?",
+      "answer": "The files do not name the buyer.",
+      "evidence": []
+    },
+    {
+      "id": "unrelated-cooking",
+      "question": "How long should I boil pasta?",
+      "answer": "The files do not give cooking instructions.",
+      "evidence": []
+    }
+  ]
+}
